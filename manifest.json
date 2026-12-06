@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Grimório de Estudos",
+  "short_name": "Grimório",
+  "description": "RPG pessoal de estudos: habilidades, XP, pets e um quarto de estudos em diorama.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121827",
+  "theme_color": "#121827",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
